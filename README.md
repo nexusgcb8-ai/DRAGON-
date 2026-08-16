@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 Welcome to GCB TECH WORLD
+# 🌐 GCB TECH WORLD
 
 **Global Creative Builders**  
 *Building the Future, One Line of Code at a Time*
